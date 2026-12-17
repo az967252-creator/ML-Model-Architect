@@ -1,0 +1,373 @@
+harvested_at: '2026-12-17T18:52:28.466431+00:00'
+cutoff_date: '2026-11-17'
+total_candidates: 55
+candidates:
+- group_id: '01'
+  group_name: Linear Models
+  title: 'High-dimensional Generalized Functional Linear Models in Reproducing Kernel
+    Hilbert Spaces: Consistent Model Selection and Minimax Prediction'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26656v1
+  doi: 10.48550/arXiv.2612.26656
+- group_id: '01'
+  group_name: Linear Models
+  title: 'NeuroMDD: Frontal EEG Biomarker Discovery and Cross-Dataset Replication
+    for Major Depressive Disorder'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26612v1
+  doi: 10.48550/arXiv.2612.26612
+- group_id: '01'
+  group_name: Linear Models
+  title: Semiparametric inference for empirical coefficient functionals with inconsistent
+    high-dimensional nuisance estimates
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26386v1
+  doi: 10.48550/arXiv.2612.26386
+- group_id: '01'
+  group_name: Linear Models
+  title: 'Online Context Distillation: Learning from a Single Forward Pass'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26372v1
+  doi: 10.48550/arXiv.2612.26372
+- group_id: '01'
+  group_name: Linear Models
+  title: Mapping the Limits of Sensor-Based Human Activity Recognition
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26295v1
+  doi: 10.48550/arXiv.2612.26295
+- group_id: '02'
+  group_name: Tree Models
+  title: Full temporal response encoding for multistate microwave frequency sensing
+    in a Brillouin photonic link
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26871v1
+  doi: 10.48550/arXiv.2612.26871
+- group_id: '02'
+  group_name: Tree Models
+  title: Probing anomalous quartic gauge couplings with diphotons and missing energy
+    at muon colliders
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26827v1
+  doi: 10.48550/arXiv.2612.26827
+- group_id: '02'
+  group_name: Tree Models
+  title: Predicting Bivariate Bicycle Code Performance
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26797v1
+  doi: 10.48550/arXiv.2612.26797
+- group_id: '02'
+  group_name: Tree Models
+  title: Optimal Boolean Rule Sets via Cover-Based Branch-and-Price
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26409v1
+  doi: 10.48550/arXiv.2612.26409
+- group_id: '02'
+  group_name: Tree Models
+  title: 'Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer
+    Interfaces: A Comparative Analysis'
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.25547v1
+  doi: 10.48550/arXiv.2612.25547
+- group_id: '03'
+  group_name: Gradient Boosting
+  title: 'Spatial Risk Patterns of PTW Collisions under Cognitive Stress: Implications
+    for Safety Management'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26288v1
+  doi: 10.48550/arXiv.2612.26288
+- group_id: '03'
+  group_name: Gradient Boosting
+  title: Stereo Visual Navigation for Global Displacement Prediction of Autonomous
+    Vehicles in GNSS-Compromised Environments
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.25559v1
+  doi: 10.48550/arXiv.2612.25559
+- group_id: '03'
+  group_name: Gradient Boosting
+  title: 'LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation
+    Anomaly and Reliability Logs'
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.24805v1
+  doi: 10.48550/arXiv.2612.24805
+- group_id: '03'
+  group_name: Gradient Boosting
+  title: How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection?
+    Stability, Faithfulness and Manipulability
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.24426v1
+  doi: 10.48550/arXiv.2612.24426
+- group_id: '03'
+  group_name: Gradient Boosting
+  title: 'Where to Place and When to Operate an Optical Ground Station: a Machine
+    Learning Based Approach'
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.24177v1
+  doi: 10.48550/arXiv.2612.24177
+- group_id: '04'
+  group_name: Neural Networks
+  title: 'VESPER: Variable-Specific Regularization for Enhancing Predictive Performance
+    in Tabular Deep Learning'
+  published: '2026-12-08'
+  url: http://arxiv.org/abs/2612.12720v1
+  doi: 10.48550/arXiv.2612.12720
+- group_id: '04'
+  group_name: Neural Networks
+  title: Explainable Machine Learning for Cardiovascular Disease Prediction in the
+    Jackson Heart Study Incorporating Clinical and Social Determinants of Health
+  published: '2026-12-03'
+  url: http://arxiv.org/abs/2612.06388v1
+  doi: 10.48550/arXiv.2612.06388
+- group_id: '04'
+  group_name: Neural Networks
+  title: Random Voronoi Networks
+  published: '2026-11-25'
+  url: http://arxiv.org/abs/2611.33875v1
+  doi: 10.48550/arXiv.2611.33875
+- group_id: '04'
+  group_name: Neural Networks
+  title: 'Joint Classification and Generation on Tabular Data: an Empirical Study'
+  published: '2026-11-24'
+  url: http://arxiv.org/abs/2611.32225v1
+  doi: 10.48550/arXiv.2611.32225
+- group_id: '05'
+  group_name: Tabular Foundation Models
+  title: 'Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26375v1
+  doi: 10.48550/arXiv.2612.26375
+- group_id: '05'
+  group_name: Tabular Foundation Models
+  title: Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular
+    Data
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26234v1
+  doi: 10.48550/arXiv.2612.26234
+- group_id: '05'
+  group_name: Tabular Foundation Models
+  title: Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26212v1
+  doi: 10.48550/arXiv.2612.26212
+- group_id: '05'
+  group_name: Tabular Foundation Models
+  title: 'Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison
+    with Traditional Learners'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.25964v1
+  doi: 10.48550/arXiv.2612.25964
+- group_id: '05'
+  group_name: Tabular Foundation Models
+  title: 'ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate
+    Discourse on X'
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.23115v1
+  doi: 10.48550/arXiv.2612.23115
+- group_id: '06'
+  group_name: Clustering
+  title: 'OccSum: Occurrence-Based Keyframe Selection for Video Summarization'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.27054v1
+  doi: 10.48550/arXiv.2612.27054
+- group_id: '06'
+  group_name: Clustering
+  title: 'Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role
+    of Symbolic Multimodal Cues'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.25920v1
+  doi: 10.48550/arXiv.2612.25920
+- group_id: '06'
+  group_name: Clustering
+  title: Hogwild Hartigan k-means Clustering
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.24756v1
+  doi: 10.48550/arXiv.2612.24756
+- group_id: '06'
+  group_name: Clustering
+  title: 'TAPe for Video Scene Segmentation: A Controlled Comparison with Classical
+    Encodings and Pretrained Vision Models under a Fixed HDBSCAN Protocol'
+  published: '2026-12-13'
+  url: http://arxiv.org/abs/2612.20703v1
+  doi: 10.48550/arXiv.2612.20703
+- group_id: '06'
+  group_name: Clustering
+  title: 'Fast Fourier Transform-Based Denoising and Unsupervised Geological Interpretation
+    of Well Logs: Stratigraphic and Facies Characterisation in Well C, Offshore Keta
+    Basin'
+  published: '2026-12-11'
+  url: http://arxiv.org/abs/2612.19302v1
+  doi: 10.48550/arXiv.2612.19302
+- group_id: '07'
+  group_name: Nearest Neighbors
+  title: A Composable Graph Index for Hybrid Vector Search
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.25910v1
+  doi: 10.48550/arXiv.2612.25910
+- group_id: '07'
+  group_name: Nearest Neighbors
+  title: 'HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable
+    Selection'
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.24829v1
+  doi: 10.48550/arXiv.2612.24829
+- group_id: '07'
+  group_name: Nearest Neighbors
+  title: 'Clearline: Multi-Host Dynamic Vector Search on Non-Coherent CXL Memory'
+  published: '2026-12-13'
+  url: http://arxiv.org/abs/2612.20425v1
+  doi: 10.48550/arXiv.2612.20425
+- group_id: '07'
+  group_name: Nearest Neighbors
+  title: Monitoring Quantitative Robustness
+  published: '2026-12-12'
+  url: http://arxiv.org/abs/2612.20215v1
+  doi: 10.48550/arXiv.2612.20215
+- group_id: '07'
+  group_name: Nearest Neighbors
+  title: 'Learning Without Looking Back: Spherical Prototype Routing and Chebyshev
+    Adaptation for Domain-Incremental Learning'
+  published: '2026-12-10'
+  url: http://arxiv.org/abs/2612.17312v1
+  doi: 10.48550/arXiv.2612.17312
+- group_id: 08
+  group_name: Probabilistic Models
+  title: Property-Aware Molecular Representation Learning for Inverse Molecular Design
+    via Conditional Diffusion Prior VAEs
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.25694v1
+  doi: 10.48550/arXiv.2612.25694
+- group_id: 08
+  group_name: Probabilistic Models
+  title: 'No Labels, Some Problems: Continual Adaptation in Data Streams with Label
+    Proportions'
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.22028v1
+  doi: 10.48550/arXiv.2612.22028
+- group_id: 08
+  group_name: Probabilistic Models
+  title: A Comparative Study of Machine-Learning Models for the Proton Structure Function
+    $F_2(x, Q^2)$ Using BCDMS Data
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.21524v1
+  doi: 10.48550/arXiv.2612.21524
+- group_id: 08
+  group_name: Probabilistic Models
+  title: Gaussian Process Regression with Fairness Objectives
+  published: '2026-12-12'
+  url: http://arxiv.org/abs/2612.19818v1
+  doi: 10.48550/arXiv.2612.19818
+- group_id: 08
+  group_name: Probabilistic Models
+  title: Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula
+    for Neurosurgery
+  published: '2026-12-11'
+  url: http://arxiv.org/abs/2612.18126v1
+  doi: 10.48550/arXiv.2612.18126
+- group_id: 09
+  group_name: Ensembles & Stacking
+  title: 'SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European
+    Languages'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.27083v1
+  doi: 10.48550/arXiv.2612.27083
+- group_id: '10'
+  group_name: Dimensionality Reduction
+  title: Anomaly detection in tree-structured datasets for application in industrial
+    automotive design for crashworthiness
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26749v1
+  doi: 10.48550/arXiv.2612.26749
+- group_id: '10'
+  group_name: Dimensionality Reduction
+  title: 'One Map, Many Recipes: Configuration Dependence in Training-Free PCA Localization'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.25879v1
+  doi: 10.48550/arXiv.2612.25879
+- group_id: '10'
+  group_name: Dimensionality Reduction
+  title: 'Multivariate Wishart processes: a computational search for universality
+    classes'
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.23900v1
+  doi: 10.48550/arXiv.2612.23900
+- group_id: '10'
+  group_name: Dimensionality Reduction
+  title: Few-Shot Cross-Subject Intracortical Speech Decoding Using the Shared Response
+    Model
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.21595v1
+  doi: 10.48550/arXiv.2612.21595
+- group_id: '10'
+  group_name: Dimensionality Reduction
+  title: A Machine Learning Approach to Meteorite Spectral Classification
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.24580v1
+  doi: 10.48550/arXiv.2612.24580
+- group_id: '11'
+  group_name: Anomaly Detection
+  title: Unsupervised LSTM-Autoencoder for Credit Card Fraud Screening under a Fixed
+    Review Budget
+  published: '2026-12-15'
+  url: http://arxiv.org/abs/2612.23676v1
+  doi: 10.48550/arXiv.2612.23676
+- group_id: '11'
+  group_name: Anomaly Detection
+  title: Quantifying Layered Security Overhead in Explainable Machine Learning Fraud
+    Detection Systems
+  published: '2026-12-13'
+  url: http://arxiv.org/abs/2612.20808v1
+  doi: 10.48550/arXiv.2612.20808
+- group_id: '11'
+  group_name: Anomaly Detection
+  title: 'Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry
+    Pi 5: Measured Costs and an Audit of Claims Against Code'
+  published: '2026-12-04'
+  url: http://arxiv.org/abs/2612.08434v2
+  doi: 10.48550/arXiv.2612.08434
+- group_id: '11'
+  group_name: Anomaly Detection
+  title: 'Intelligent Event-Safe Cyber-Physical Attack Detection and Localization
+    in Critical Water Infrastructure: A Cross-Dataset Study of SWaT and WADI'
+  published: '2026-12-01'
+  url: http://arxiv.org/abs/2612.02646v1
+  doi: 10.48550/arXiv.2612.02646
+- group_id: '11'
+  group_name: Anomaly Detection
+  title: 'Smart-Meter Anomaly Detection Under Domain Shift: Ranking Quality Versus
+    Alarm Burden'
+  published: '2026-12-01'
+  url: http://arxiv.org/abs/2612.02260v1
+  doi: 10.48550/arXiv.2612.02260
+- group_id: '12'
+  group_name: Time Series
+  title: 'PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate
+    Time Series Forecasting'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26795v1
+  doi: 10.48550/arXiv.2612.26795
+- group_id: '12'
+  group_name: Time Series
+  title: 'Context as Action: Composable Language Interventions for Time-Series World
+    Models'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26681v1
+  doi: 10.48550/arXiv.2612.26681
+- group_id: '12'
+  group_name: Time Series
+  title: 'PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting'
+  published: '2026-12-16'
+  url: http://arxiv.org/abs/2612.26191v1
+  doi: 10.48550/arXiv.2612.26191
+- group_id: '12'
+  group_name: Time Series
+  title: 'PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for
+    Efficient Time-Series Forecasting'
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.21699v1
+  doi: 10.48550/arXiv.2612.21699
+- group_id: '12'
+  group_name: Time Series
+  title: 'PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under
+    Block Missingness'
+  published: '2026-12-14'
+  url: http://arxiv.org/abs/2612.21592v1
+  doi: 10.48550/arXiv.2612.21592
