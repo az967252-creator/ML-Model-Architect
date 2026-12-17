@@ -113,19 +113,19 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
         with:
           fetch-depth: 0
-      - name: Verify SOTA PR only touches candidates.yaml
+      - name: Verify SOTA PR only touches allowed SOTA output files
         run: |
           BASE="${{ github.event.pull_request.base.sha }}"
           HEAD="${{ github.event.pull_request.head.sha }}"
           CHANGED=$(git diff --name-only "$BASE" "$HEAD")
           echo "Changed files:"
           echo "$CHANGED"
-          INVALID=$(echo "$CHANGED" | grep -v '^references/candidates.yaml$' || true)
+          INVALID=$(echo "$CHANGED" | grep -vE '^(references/candidates\.yaml|SOTA-UPDATES\.md)$' || true)
           if [ -n "$INVALID" ]; then
-            echo "::error::SOTA PR touched files beyond references/candidates.yaml"
+            echo "::error::SOTA PR touched files beyond references/candidates.yaml and SOTA-UPDATES.md"
             exit 1
           fi
-          echo "OK: Only candidates.yaml was modified."
+          echo "OK: Only allowed SOTA files were modified."
 
   live-network-check:
     if: github.event_name == 'schedule'
